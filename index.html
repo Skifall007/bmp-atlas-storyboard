@@ -248,6 +248,101 @@ body { font-family: "Inter", system-ui, sans-serif; color: #e7dccb; -webkit-font
 .story-timeline-dot.active { width: 48px; }
 .story-timeline-dot:hover { background: rgba(231,220,203,0.4); }
 
+/* MOBILE RESPONSIVE */
+
+/* Tablets & Small Screens */
+@media (max-width: 768px) {
+  .story-letterbox-top, .story-letterbox-bottom { height: 40px; }
+  .story-meta-tl { top: 52px; left: 20px; font-size: 9px; }
+  .story-meta-tr { top: 52px; right: 20px; font-size: 9px; }
+  .story-meta-bl { bottom: 52px; left: 20px; font-size: 9px; }
+  .story-center { padding: 0 24px; }
+  .story-kicker { font-size: 9px; letter-spacing: 0.3em; margin-bottom: 16px; }
+  .story-title-xl { font-size: clamp(36px, 8vw, 64px); }
+  .story-subtitle { margin-top: 24px; font-size: clamp(14px, 1.4vw, 18px); }
+  .story-toc { padding: 0 24px; }
+  .story-toc-row {
+    grid-template-columns: 50px 1fr 30px;
+    gap: 16px;
+    padding: 16px 0;
+  }
+  .story-toc-num { font-size: 20px; }
+  .story-toc-name { font-size: clamp(16px, 1.8vw, 24px); }
+  .story-toc-q { font-size: clamp(12px, 1vw, 15px); }
+  .story-toc-arrow { font-size: 16px; }
+  .story-act-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 0 20px;
+  }
+  .story-act-num { font-size: clamp(80px, 15vw, 180px); }
+  .story-act-fullscreen { padding: 60px 20px 80px; }
+  .story-big-numeral { font-size: clamp(200px, 40vw, 400px); }
+  .story-nav-arrow { display: none; }
+  .story-timeline { bottom: 60px; gap: 4px; }
+  .story-timeline-dot { width: 20px; height: 3px; }
+  .story-timeline-dot.active { width: 32px; }
+  .story-scene-body { padding: 0 16px; }
+  .story-scene-title { font-size: clamp(36px, 6vw, 80px); }
+  .story-scene-tagline { font-size: clamp(14px, 1.4vw, 20px); }
+  .story-scene-grid { gap: 24px; margin-top: 32px; }
+  .story-scene-text { font-size: clamp(14px, 1.2vw, 17px); }
+  .story-credits { bottom: 60px; font-size: 8px; }
+  .story-scroll-cue { bottom: 60px; font-size: 18px; }
+}
+
+/* Mobile Phones */
+@media (max-width: 480px) {
+  .story-letterbox-top, .story-letterbox-bottom { height: 32px; }
+  .story-meta-tl { top: 42px; left: 12px; font-size: 8px; gap: 8px; }
+  .story-meta-tr { top: 42px; right: 12px; font-size: 8px; gap: 8px; }
+  .story-meta-bl { bottom: 42px; left: 12px; font-size: 8px; }
+  .story-center { padding: 0 16px; }
+  .story-kicker { font-size: 7px; letter-spacing: 0.2em; margin-bottom: 12px; }
+  .story-title-xl { font-size: clamp(28px, 7vw, 48px); line-height: 1; }
+  .story-subtitle { margin-top: 16px; font-size: clamp(12px, 1.2vw, 15px); }
+  .story-toc { padding: 0 16px; }
+  .story-toc-row {
+    grid-template-columns: 40px 1fr 24px;
+    gap: 12px;
+    padding: 12px 0;
+  }
+  .story-toc-num { font-size: 16px; opacity: 0.3; }
+  .story-toc-name { font-size: clamp(14px, 1.6vw, 18px); }
+  .story-toc-q { font-size: clamp(11px, 0.9vw, 12px); }
+  .story-toc-arrow { font-size: 14px; }
+  .story-act-content { padding: 0 16px; gap: 20px; }
+  .story-act-num { font-size: clamp(48px, 12vw, 100px); }
+  .story-act-desc { font-size: clamp(14px, 1.2vw, 18px); margin-top: 16px; }
+  .story-act-fullscreen { padding: 50px 16px 70px; }
+  .story-big-numeral { font-size: clamp(120px, 30vw, 250px); }
+  .story-scene-body { padding: 0 12px; }
+  .story-scene-title { font-size: clamp(28px, 5vw, 56px); }
+  .story-scene-tagline { font-size: clamp(12px, 1.2vw, 16px); margin-top: 12px; }
+  .story-scene-grid { gap: 16px; margin-top: 24px; }
+  .story-col-label { font-size: 9px; margin-bottom: 8px; }
+  .story-scene-text { font-size: clamp(13px, 1.1vw, 15px); line-height: 1.4; }
+  .story-company-chip { font-size: 8px; padding: 4px 8px; }
+  .story-list li { font-size: clamp(12px, 1vw, 14px); padding-left: 14px; }
+  .story-cta { padding: 14px 24px; font-size: 10px; gap: 10px; margin-top: 24px; }
+  .story-act-buttons { gap: 8px; margin-top: 24px; }
+  .story-act-btn { padding: 8px 14px; font-size: 9px; }
+  .story-back { font-size: 10px; }
+  .story-caption { font-size: 10px; }
+  .story-timeline { bottom: 50px; }
+  .story-timeline-dot { width: 16px; height: 2px; }
+  .story-timeline-dot.active { width: 24px; }
+  .story-credits { bottom: 50px; font-size: 7px; }
+  .story-scroll-cue { bottom: 50px; font-size: 16px; }
+}
+
+/* Très petits écrans */
+@media (max-width: 360px) {
+  .story-title-xl { font-size: clamp(24px, 6vw, 40px); }
+  .story-toc-row { grid-template-columns: 35px 1fr 20px; }
+  .story-act-num { font-size: clamp(40px, 10vw, 80px); }
+}
+
 ::-webkit-scrollbar { width: 0; }
 ::selection { background: rgba(242,107,58,0.4); color: #fff; }
 </style>
