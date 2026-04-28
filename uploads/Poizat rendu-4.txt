@@ -1,0 +1,219 @@
+
+III. Présenter les modèles de business model par regroupements
+
+
+Les différents formats de business model peuvent être présentés par regroupements afin d’éviter l’effet catalogue. Chaque regroupement répond à une question économique différente: 
+* Comment l’argent entre ?
+* Comment le prix positionne l’offre ?
+* comment la valeur arrive au client ?
+* Comment la relation se stabilise ?
+* Comment la communauté contribue ?
+* Comment les ressources sont valorisées ?
+* Comment l’entreprise se place dans une chaîne de valeur ? 
+Les patterns doivent être compris comme des mécanismes combinables. Ils n’ont de sens que lorsqu’ils sont reliés à un problème client, à des coûts maîtrisés et à une capacité réelle de captation de valeur.
+Les cas concrets sont intégrés directement sous les définitions afin de montrer que chaque mécanisme correspond à une logique observable. L’enjeu n’est donc pas de mémoriser des noms, mais de reconnaître les structures économiques qui se cachent derrière des entreprises, des plateformes, des services ou des projets entrepreneuriaux.
+1. Logiques de revenu et de tarification d’usage
+Ce premier regroupement porte sur la manière dont l’argent entre dans l’organisation. Il précise qui paie, à quel rythme, avec quel niveau de récurrence et selon quelle unité de valeur. Ces modèles sont souvent décisifs, car une même proposition peut devenir rentable ou fragile selon qu’elle est vendue à l’unité, par abonnement, par usage ou par compléments.
+Business Model
+	Fonctionnement
+	Illustration
+	Add-on
+	Le modèle add-on consiste à proposer une offre de base à un prix attractif, puis à capter une partie importante de la marge grâce à des options, services ou fonctionnalités complémentaires. La logique fonctionne si le prix d’entrée réduit la barrière d’achat et si les ajouts correspondent à de vrais besoins différenciés.
+	Le jeu de base Dj Héro permet de constituer une base d’utilisateurs, tandis que des packs de morceaux, accessoires ou contenus additionnels peuvent prolonger l’expérience et générer des revenus récurrents. Dans le transport aérien, Ryanair applique le même mécanisme avec les bagages, l’embarquement prioritaire ou le choix du siège.
+	Cash Machine
+	La cash machine repose sur un cycle de trésorerie favorable. Le client paie avant que l’entreprise ait supporté l’ensemble de ses coûts. Le modèle ne modifie pas seulement le revenu, il finance l’activité par l’avance client et limite le besoin en fonds de roulement.
+	Dell a longtemps vendu des ordinateurs avant de les assembler, ce qui permettait d’encaisser immédiatement puis de payer les composants plus tard. Les précommandes, les cartes cadeaux ou les abonnements annuels utilisent la même logique en créant une avance de trésorerie utile au financement de la croissance.
+	Forfait
+	Le forfait donne accès à un ensemble défini ou illimité de services contre un prix fixe. Il simplifie la décision du client et stabilise le revenu de l’entreprise, mais suppose que la consommation moyenne reste compatible avec le coût réel de délivrance du service.
+	Chez Netflix, l’utilisateur paie un montant mensuel et peut regarder autant de contenus qu’il le souhaite. Le modèle est viable tant que le coût d’acquisition et de diffusion des contenus reste inférieur à la valeur générée par la base d’abonnés et par leur rétention.
+	Abonnement
+	L’abonnement transforme une transaction ponctuelle en relation récurrente. Il permet de prévoir les revenus, de mesurer la rétention, de calculer la valeur vie client et d’installer une habitude d’usage. Sa fragilité principale réside dans le churn, c’est-à-dire l’arrêt de l’abonnement.
+	Adobe Creative Cloud montre la puissance du passage d’une licence achetée occasionnellement à un accès mensuel. L’entreprise sécurise des revenus récurrents, met les utilisateurs à jour en continu et transforme un logiciel en service permanent plutôt qu’en achat isolé.
+	Freemium
+	Le freemium combine une version gratuite, destinée à réduire la friction d’adoption, et une version payante qui débloque des fonctionnalités, des limites plus élevées ou un usage professionnel. Le modèle n’est viable que si les utilisateurs gratuits créent de la diffusion sans absorber trop de ressources.
+	Zoom a popularisé ce mécanisme avec des réunions gratuites limitées dans le temps. La contrainte n’empêche pas l’usage de découverte, mais elle crée une incitation claire pour les équipes, enseignants ou entreprises qui ont besoin de sessions plus longues et de fonctions avancées.
+	Pay per Use 
+	Le paiement à l’usage facture le client en fonction de sa consommation réelle. Il réduit le risque perçu par l’acheteur, car celui-ci ne paie pas un accès permanent, mais une unité utilisée. L’entreprise doit cependant connaître très précisément son coût marginal.
+	Xerox permet d’illustrer ce déplacement, au lieu d’imposer l’achat d’une machine coûteuse, la location et la facturation à la copie ont rendu la photocopie accessible à davantage d’organisations. Le modèle a transformé une barrière d’investissement en dépense variable liée à l’usage.
+	Pay What You Want
+	Le pay what you want laisse au client la liberté de choisir le prix payé, parfois avec un montant suggéré. Il repose sur la confiance, la norme sociale, l’attachement à une communauté ou la volonté de soutenir un créateur. Il reste risqué lorsque les coûts variables sont élevés.
+	Radiohead a utilisé ce modèle pour l’album In Rainbows, proposé en ligne avec un prix libre. L’intérêt ne résidait pas seulement dans les paiements directs, mais aussi dans l’attention médiatique, la relation renforcée avec les fans et les revenus indirects liés aux ventes physiques et aux concerts.
+	Revenus cachés
+	Les revenus cachés apparaissent lorsque l’utilisateur principal ne paie pas directement le service. Le revenu provient d’un tiers, souvent un annonceur, qui paie pour accéder à l’attention, aux intentions ou à l’audience générée par le service gratuit.
+	Google Search est l’exemple central : la recherche est gratuite pour l’utilisateur, mais les annonceurs financent le modèle en achetant de la visibilité sur des requêtes précises. La gratuité apparente ne signifie donc pas absence de modèle ; elle déplace simplement le payeur.
+	Rasoir et lames
+	Le modèle rasoir et lames vend ou distribue un produit principal à faible marge, puis capte la valeur sur des consommables, accessoires ou contenus indispensables. Il suppose une compatibilité suffisamment contrôlée pour maintenir la récurrence d’achat.
+	Nespresso repose sur cette architecture, la machine installe l’usage, tandis que les capsules génèrent des revenus récurrents. Le modèle combine produit matériel, consommable propriétaire, distribution maîtrisée, image premium et expérience client standardisée.
+	Enchère
+	L’enchère laisse le prix être déterminé par la confrontation entre acheteurs. Elle convient aux biens rares, aux capacités limitées ou aux situations où la valeur perçue varie fortement selon les personnes. Le vendeur cherche alors à révéler le prix maximal acceptable.
+	Sotheby’s et Christie’s utilisent ce modèle pour l’art, les montres ou les objets de collection. Une œuvre rare n’a pas de prix stable, l’enchère transforme l’incertitude de valorisation en compétition entre acheteurs et permet de capter une partie de cette tension.
+	
+
+2. Positionnement par le prix et accessibilité
+Le deuxième regroupement concerne la manière dont le prix positionne l’offre. Le prix peut traduire une promesse de simplicité, d’accessibilité, de prestige ou de rupture avec les codes du marché. Il ne s’agit donc pas seulement d’un niveau tarifaire, mais d’un choix stratégique qui structure les coûts, la cible et l’image.
+
+
+Business Model
+	Fonctionnement
+	Illustration
+	Pas de chichi
+	Le pas de chichi supprime tout ce qui n’est pas essentiel à la proposition de valeur afin de proposer un prix bas. Cette logique suppose d’accepter une expérience plus simple, moins personnalisée ou moins confortable, tout en maintenant la fonction principale.
+	Ryanair illustre ce modèle dans l’aérien avec un service recentré sur le transport, tandis que les repas, bagages, sièges ou priorités deviennent optionnels. Le client accepte la réduction de confort parce que l’avantage prix est clairement visible.
+	Aïkido
+	L’aïkido consiste à prendre le contre-pied de la logique dominante du marché. Au lieu de concurrencer les acteurs établis sur leurs critères de performance, l’entreprise change les critères du jeu et attire les clients qui valorisent une autre proposition.
+	Nintendo a appliqué cette logique avec la Wii, pendant que Sony et Microsoft rivalisent sur la puissance graphique, Nintendo a privilégié le jeu familial, le mouvement et l’accessibilité. La console moins puissante est devenue attractive parce qu’elle ne jouait pas la même bataille.
+	Robin des bois
+	Le modèle Robin Hood fait payer davantage les clients les plus solvables afin de financer l’accès d’un segment moins favorisé. Il combine logique commerciale et impact social, mais exige un équilibre délicat entre prix premium, crédibilité et maîtrise des coûts.
+	Warby Parker vend des lunettes à un prix accessible dans les pays développés tout en soutenant des programmes d’accès à la correction visuelle. Le prix payé par une clientèle solvable permet de financer une partie de l’impact social et de renforcer l’image de marque.
+	Cibler les pauvres
+	Cibler les pauvres consiste à concevoir un modèle pour des populations à faible revenu. Il ne s’agit pas seulement de baisser le prix, il faut repenser le format, la distribution, les volumes, les coûts et parfois le financement afin de rendre l’offre viable à très faible marge unitaire.
+	Grameen Bank a rendu le microcrédit accessible à des emprunteurs exclus du système bancaire classique. La faiblesse des montants prêtés est compensée par le volume, la proximité locale et des mécanismes collectifs de confiance.
+	Luxe ultime
+	Le luxe ultime cible une clientèle très réduite avec une promesse d’exclusivité, de rareté, de qualité exceptionnelle et de statut. Les volumes sont faibles, mais les marges unitaires et la valeur symbolique sont très élevées.
+	Hermès illustre ce modèle avec le sac Birkin, dont la rareté organisée renforce le désir. Le produit n’est pas seulement un objet fonctionnel, il devient un signe social, un actif de marque et parfois un bien de collection.
+	
+
+3. Canaux, distribution et architecture commerciale
+Le troisième regroupement étudie la manière dont la valeur arrive jusqu’au client. Le choix du canal conditionne la marge, le contrôle de l’expérience, la vitesse de croissance et la dépendance aux intermédiaires. Deux offres proches peuvent donc produire des modèles très différents selon qu’elles passent par une boutique, une plateforme, un réseau de partenaires ou une franchise.
+
+
+
+
+
+
+
+
+Business Model
+	Fonctionnement
+	Illustration
+	Vente directe
+	La vente directe supprime ou réduit les intermédiaires entre l’entreprise et le client final. Elle permet de contrôler l’expérience, de récupérer une marge plus importante et de mieux connaître le client, mais elle transfère aussi à l’entreprise les coûts de distribution et d’acquisition.
+
+
+	Tesla vend ses véhicules via son site et ses showrooms plutôt que par un réseau classique de concessionnaires. Le modèle renforce la maîtrise de la relation client et de la marque, tout en obligeant Tesla à construire elle-même son dispositif commercial.
+	E-commerce
+	L’e-commerce vend à distance par des canaux numériques. Il ne se limite pas à un site de paiement, il suppose acquisition digitale, logistique, confiance, avis, retours, service après-vente et capacité à convertir l’attention en achat.
+	Amazon a commencé comme librairie en ligne avant d’élargir massivement son offre. Son modèle ne vient pas seulement de la vente sur internet, mais de la maîtrise progressive de la logistique, des recommandations, de la marketplace et de la livraison.
+	Self-service
+	Le self-service transfère une partie du travail au client en échange d’un prix inférieur, d’une disponibilité accrue ou d’un parcours plus fluide. Il fonctionne lorsque l’effort demandé est accepté parce qu’il réduit le coût ou accélère le service.
+	IKEA fait participer le client au choix en magasin, au transport et au montage. Cette participation réduit les coûts logistiques et de main-d’œuvre, ce qui permet de proposer des meubles moins chers tout en conservant une expérience de marque cohérente.
+	Affiliation
+	L’affiliation rémunère des partenaires pour l’apport de trafic, de prospects ou de ventes. Elle transforme des médias, influenceurs, comparateurs ou sites spécialisés en force commerciale variable, payée à la performance plutôt qu’au forfait.
+	Le programme Amazon Associates permet à des blogs ou créateurs de contenus d’être commissionnés lorsqu’un achat provient de leurs liens. L’entreprise élargit ainsi son réseau de recommandation sans salarier directement les prescripteurs.
+	Supermarché
+	Le supermarché regroupe une grande diversité d’offres dans un même lieu physique ou numérique. La valeur vient de la largeur de gamme, de la facilité de comparaison et de l’idée qu’un client trouvera presque toujours une solution adaptée.
+	Decathlon fonctionne comme un supermarché du sport, le client peut y trouver des produits pour des pratiques très différentes, du débutant au sportif avancé. La largeur de l’offre, les marques propres et la cohérence de l’expérience créent un modèle plus large qu’un simple magasin spécialisé.
+	Marque blanche
+	La marque blanche consiste à produire un bien ou un service qui sera commercialisé sous l’identité d’un autre acteur. Le producteur valorise son savoir-faire industriel ou technologique, tandis que le distributeur enrichit son offre sans développer entièrement le produit.
+	Les marques de distributeurs dans l’alimentaire reposent souvent sur cette logique, un industriel fabrique un produit, mais celui-ci est vendu sous la marque de l’enseigne. Le client achète la promesse du distributeur, tandis que le fabricant bénéficie de volumes.
+	Franchise
+	La franchise permet de diffuser rapidement un concept en confiant l’exploitation locale à des entrepreneurs indépendants. Le franchiseur apporte marque, méthode, standards et formation . Le franchisé apporte capital, travail local et connaissance du terrain.
+	McDonald’s illustre la puissance de ce modèle. Le restaurant visible vend des burgers, mais l’avantage économique vient de la standardisation, de la réplication, de la formation des franchisés et du contrôle des emplacements. Le film The Founder montre précisément ce passage d’un restaurant performant à un système réplicable.
+	4. Relation client, fidélisation et valeur perçue
+Ce regroupement porte sur la relation installée avec le client une fois l’offre découverte. Certains modèles cherchent à augmenter la rétention, d’autres à renforcer l’expérience, à verrouiller un écosystème ou à rendre visible un composant qui soutient la confiance. La valeur ne vient plus seulement du produit, mais de la relation construite autour de lui.
+
+
+Business Model
+	Fonctionnement
+	Illustration
+	Loyauté du client
+	La fidélisation transforme la relation client en actif économique. Elle réduit le coût d’acquisition, augmente la fréquence d’achat et permet de mieux anticiper la valeur vie client. Elle doit cependant reposer sur une valeur réelle, et non uniquement sur des points ou des promotions.
+	Starbucks Rewards récompense les achats répétés, personnalise les offres et encourage l’usage de l’application. Le programme ne se limite pas à des réductions, il installe un rituel, collecte des données d’usage et facilite le paiement récurrent.
+	Lock-in
+	Le lock-in rend la sortie du système moins attractive ou plus coûteuse pour le client. Il peut être technique, contractuel, relationnel ou lié aux données. Il devient acceptable lorsqu’il apporte aussi du confort, de la continuité ou une meilleure expérience.
+	L’écosystème Apple repose sur cette logique,  iPhone, iCloud, AirPods, Apple Watch et App Store fonctionnent très bien ensemble. Quitter l’écosystème n’est pas impossible, mais la perte de fluidité, de données et d’habitudes rend la sortie moins évidente.
+	Experience Selling
+	L'expérience selling consiste à vendre un vécu, une atmosphère ou un rituel autant qu’un produit. La valeur perçue augmente parce que le client achète une situation, une identité ou une émotion, et non seulement une fonction.
+	Disneyland ne vend pas seulement l’accès à des attractions. Le modèle repose sur l’immersion, les décors, les personnages, les files scénarisées, les boutiques et les souvenirs. L’expérience globale justifie un prix supérieur à la simple somme des attractions.
+	Solution Provider
+	Le solution provider prend en charge un problème complet plutôt qu’un élément isolé. L’offre intègre diagnostic, produit, service, livraison, support, formation ou maintenance afin de réduire la complexité pour le client.
+	Une entreprise d’aménagement qui vend un bureau, mais aussi la conception de l’espace, la livraison, l’installation et le suivi devient fournisseur de solution. Le client n’achète plus seulement des objets, il achète un résultat opérationnel prêt à l’usage.
+	Ingredient Branding
+	L'ingrédient branding rend visible un composant ou une technologie intégrée au produit final. Le composant devient une preuve de qualité et renforce la confiance dans l’offre globale, même s’il n’est pas vendu directement au consommateur final.
+	Intel Inside a rendu le processeur visible dans l’achat d’un ordinateur. Le client ne voyait pas le composant, mais la présence du logo rassurait sur la performance et permettait à Intel de capter de la valeur dans une chaîne de valeur dominée par les fabricants de PC.
+	5. Contribution, ouverture et personnalisation
+Le cinquième regroupement rassemble les modèles où l’entreprise ne produit pas toute la valeur seule. Elle peut mobiliser une foule, une communauté, des utilisateurs concepteurs ou des partenaires externes. La difficulté centrale devient alors la coordination, il faut ouvrir suffisamment pour bénéficier des contributions, tout en maintenant qualité, cohérence et captation de valeur.
+
+
+Business Model
+	Fonctionnement
+	Illustration
+	Crowdfunding
+	Le crowdfunding finance un projet par une multitude de contributions individuelles. Il peut servir à lever des fonds, mais aussi à tester la demande, fédérer une communauté et réduire l’incertitude avant de produire à grande échelle.
+	Pebble a financé ses montres connectées sur Kickstarter avant leur production. Les contributeurs n’étaient pas seulement des financeurs, ils validaient l’intérêt du marché et devenaient les premiers ambassadeurs du produit.
+	Crowdsourcing
+	Le crowdsourcing externalise une partie de la production d’idées, de contenus, de données ou de résolution de problèmes vers une communauté. L’entreprise bénéficie d’une intelligence distribuée, mais doit organiser la sélection, la qualité et la reconnaissance des contributions.
+	LEGO Ideas permet aux fans de proposer des concepts de boîtes. Les projets soutenus par la communauté peuvent être produits officiellement, ce qui transforme les utilisateurs passionnés en source d’innovation et en relais de marché.
+	Open Source
+	L’open source rend le code ou une ressource technique accessible, modifiable et améliorable par une communauté. La monétisation ne vient pas nécessairement de la vente du code, mais du support, de l’hébergement, de l’intégration, de la sécurité ou de la certification.
+	Red Hat a bâti un modèle solide autour de Linux en vendant de la maintenance, de la fiabilité, du support professionnel et des certifications. L’ouverture de la technologie n’empêche donc pas la captation de valeur, elle déplace simplement la source du revenu.
+	Open Business Model
+	L’open business model organise volontairement des échanges de ressources, savoirs, technologies ou marchés avec des acteurs externes. Il reconnaît que l’innovation peut venir de l’extérieur et que certaines ressources internes peuvent être mieux valorisées par d’autres.
+	Le programme Connect + Develop de Procter & Gamble illustre cette logique. L’entreprise a cherché des innovations au-delà de ses laboratoires internes, puis les a intégrées à ses marques. L’ouverture devient un moyen d’accélérer l’innovation sans tout inventer en interne.
+	User Designed
+	Le user designed donne aux utilisateurs un rôle direct dans la conception de l’offre. Le client ne choisit plus seulement entre des options, il contribue à définir le produit, le contenu ou l’expérience, ce qui renforce l’engagement et l’adéquation au besoin.
+	Threadless a construit son modèle sur des designs de t-shirts proposés et votés par la communauté. L’entreprise limite le risque de stock en produisant des créations déjà validées par les futurs acheteurs.
+	Mass Customization
+	La mass customization combine production standardisée et personnalisation individuelle. L’entreprise conserve des économies d’échelle grâce à une base commune, tout en donnant au client le sentiment d’une offre adaptée.
+	Nike By You permet de personnaliser certaines chaussures tout en restant dans un cadre industriel maîtrisé. La personnalisation augmente la valeur perçue sans transformer chaque paire en production totalement artisanale.
+	Peer-to-Peer
+	Le peer-to-peer met en relation des particuliers ou des organisations qui échangent entre eux. La plateforme ne possède pas nécessairement l’actif principal, elle organise la confiance, la visibilité, le paiement, les avis et les règles de transaction.
+	BlaBlaCar met en relation conducteurs et passagers sur des trajets partagés. La plateforme capte une commission ou une valeur de service en rendant l’échange plus sûr, plus lisible et plus facile à organiser.
+	6. Valorisation des actifs, ressources et données
+Ce sixième regroupement montre que le modèle économique peut naître d’un actif existant, sous-utilisé, usagé, transformable ou informationnel. L’enjeu consiste à reconnaître une ressource qui n’est pas encore pleinement valorisée, puis à concevoir un mécanisme capable d’en faire une source de revenu.
+
+
+Business Model
+	Fonctionnement
+	Illustration
+	Location
+	La location permet au client d’utiliser un actif sans l’acheter. Elle convient aux biens coûteux, aux besoins temporaires ou aux situations dans lesquelles la propriété est moins importante que l’accès. L’entreprise doit maîtriser amortissement, entretien, rotation et risque de dégradation.
+	Rent the Runway applique cette logique à la mode, au lieu d’acheter une robe de créateur pour un événement ponctuel, le client la loue. Le même actif peut générer plusieurs revenus successifs si la rotation et l’entretien sont correctement organisés.
+	Propriété fractionnée
+	La propriété fractionnée répartit le coût et l’usage d’un actif entre plusieurs clients. Elle rend accessible un bien trop coûteux pour un seul utilisateur, mais impose une organisation précise des droits, calendriers, responsabilités et coûts d’entretien.
+	NetJets permet à des clients de posséder une fraction d’un avion privé et d’accéder à des heures de vol. Le modèle transforme un actif extrêmement coûteux en service partagé, plus flexible que la pleine propriété.
+	Make More Of It
+	Make More Of It consiste à valoriser une ressource ou compétence sous-utilisée en la proposant à d’autres clients. L’organisation transforme une capacité interne en nouvelle source de revenu, à condition de ne pas fragiliser son activité principale.
+	Amazon Web Services peut être lu dans cette logique. Des infrastructures techniques développées pour les besoins internes d’Amazon sont devenues une offre commerciale majeure pour d’autres entreprises. Une ressource d’exploitation devient alors un marché autonome.
+	Trash to Cash
+	Trash to Cash transforme un déchet, un invendu ou un actif dévalorisé en produit ou service vendable. La valeur ne vient pas seulement de la matière récupérée, mais du tri, du design, de la transformation, de la preuve qualité et de la distribution.
+	Un modèle de mobilier circulaire peut récupérer des meubles destinés à être jetés, les rénover, les harmoniser et les vendre en packs prêts à installer. Ce qui était un coût de débarras devient une ressource, à condition que la logistique et la qualité soient maîtrisées.
+	Troc 
+	Le troc organisé un échange de valeur sans paiement monétaire direct. Il peut être utile au lancement, lorsque la trésorerie est limitée, ou dans des partenariats où chaque partie détient une ressource utile à l’autre. Il remplace rarement un revenu stable à long terme.
+	Une jeune entreprise peut offrir une prestation de communication à un lieu événementiel en échange de l’accès à une salle pour organiser un lancement. Chaque partie reçoit une valeur identifiable, même si aucune facture monétaire immédiate n’est payée.
+	Leverage Customer Data
+	Leverage Customer Data utilise les données d’usage pour améliorer, personnaliser ou monétiser l’offre. Le modèle peut renforcer la pertinence du service, mais il exige transparence, sécurité et respect de la confiance client.
+	Netflix exploite les données de visionnage pour recommander des contenus, organiser son interface et orienter ses investissements. La donnée ne remplace pas le contenu, mais elle améliore la délivrance de valeur et augmente la probabilité de rétention.
+	Licensing de connaissances
+	La licence autorise un tiers à exploiter une marque, une technologie, un contenu, une méthode ou une propriété intellectuelle contre paiement. Elle permet d’étendre la portée d’un actif sans opérer directement chaque marché ou chaque usage.
+	Disney concède des licences sur ses personnages pour des jouets, vêtements, jeux ou produits dérivés. L’entreprise capte une valeur récurrente à partir d’actifs immatériels déjà connus, tandis que les partenaires assurent production et distribution.
+	Performance Based Contracting
+	Le performance based contracting rémunère le fournisseur selon le résultat obtenu plutôt que selon le produit vendu. Il aligne davantage les intérêts, mais exige des indicateurs mesurables, un partage clair des risques et une capacité à prouver la performance.
+	Michelin a développé des offres où le client professionnel paie pour une performance kilométrique, une disponibilité ou une réduction du coût total d’usage plutôt que pour un simple pneu. Le fournisseur gagne lorsque la solution fonctionne durablement.
+	
+
+7. Chaîne de valeur, plateformes et environnement numérique
+Le dernier regroupement situe l’entreprise dans un système plus large. Certains modèles consistent à contrôler plusieurs étapes, d’autres à se spécialiser sur une couche, à exploiter une longue traîne, à connecter deux marchés ou à transformer une activité physique en service numérique. Le choix porte ici sur l’architecture globale de création et de captation de valeur.
+
+
+Business Model
+	Fonctionnement
+	Illustration
+	Intégrateur
+	L’intégrateur contrôle plusieurs étapes de la chaîne de valeur afin de maîtriser qualité, délais, coûts et expérience client. Ce modèle peut renforcer la cohérence, mais il demande des investissements et des compétences plus larges qu’un modèle focalisé.
+	Zara illustre cette intégration dans la mode, conception, production rapide, logistique et magasins sont coordonnés pour réduire le délai entre tendance observée et produit disponible. La vitesse devient un avantage économique.
+	Layer Player
+	Le layer player se spécialise sur une couche précise utilisée par de nombreux acteurs. Il ne contrôle pas toute l’expérience finale, mais devient indispensable à plusieurs modèles.
+	Stripe fournit l’infrastructure de paiement à des milliers d’entreprises en ligne. L’entreprise ne vend pas le produit final des marchands, mais elle capte de la valeur en occupant une couche critique et réutilisable de l’écosystème numérique.
+	Longue traîne
+	La longue traîne valorise une multitude de petites demandes de niche plutôt que seulement quelques best-sellers. Le modèle fonctionne lorsque les coûts de stockage, de recherche et de distribution sont faibles, ce qui permet de rentabiliser des produits individuellement peu demandés.
+	Spotify donne accès à des millions de titres, dont beaucoup ne seraient pas présents dans un magasin physique. La plateforme peut capter de la valeur sur l’ensemble du catalogue parce que le coût de distribution numérique rend les niches économiquement exploitables.
+	Marché biface
+	Le marché biface met en relation deux groupes qui se renforcent mutuellement. La valeur pour un côté dépend de la présence de l’autre : vendeurs et acheteurs, conducteurs et passagers, hôtes et voyageurs, développeurs et utilisateurs.
+	Airbnb relie hôtes et voyageurs. Sans logements, les voyageurs ne viennent pas, sans voyageurs, les hôtes ne publient pas d’annonces. Le cœur du modèle est donc l’équilibre entre les deux côtés, la confiance et la liquidité du marché.
+	Digitalisation
+	La digitalisation transforme un processus physique, manuel ou local en service numérique. Elle peut réduire les coûts, augmenter la disponibilité, rendre les données exploitables et élargir l’accès géographique, mais elle doit préserver la valeur d’usage.
+	Doctolib a digitalisé la prise de rendez-vous médicaux. Le service réduit le temps administratif, améliore la visibilité des disponibilités et rend l’accès plus fluide pour les patients comme pour les professionnels.
+	Vente croisée
+	La vente croisée consiste à proposer à un client déjà acquis des produits ou services complémentaires cohérents. Elle augmente la valeur de la relation existante, mais devient inefficace si elle ressemble à une pression commerciale déconnectée du besoin initial.
+	Une banque qui ouvre un compte courant peut ensuite proposer une carte premium, une assurance, un livret ou un crédit adapté. La logique fonctionne si chaque offre prolonge réellement la situation du client et renforce la solution globale.
